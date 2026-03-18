@@ -119,7 +119,6 @@ We are solving **real clinical problems** with **culturally aware AI**.
 - Integration with hospital EMR systems  
 - Advanced diagnostic 
 
-## 🔗 Repository
 
-[Add your GitHub repo link here]
+
 
